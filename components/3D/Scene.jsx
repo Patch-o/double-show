@@ -149,7 +149,7 @@ export default function Scene() {
         // position: [-2, 1, 0],
       }}
     >
-      <fog attach="fog" args={["#17171b", 1, 22]} />
+      <fog attach="fog" args={["#000", 1, 22]} />
       <Scenery />
       <MarbleFloor />
       <Screen />
@@ -167,16 +167,7 @@ export default function Scene() {
           <PantsLoader />
         </Suspense>
       </FallingGroup>
-      {/* <OrbitControls
-        // maxAzimuthAngle={-Math.PI / 5}
-        // minAzimuthAngle={-Math.PI / 1.4}
-        minPolarAngle={Math.PI / 2.8}
-        maxPolarAngle={Math.PI / 2.1}
-        enablePan={false}
-        minDistance={0.7}
-        maxDistance={4}
-        target={[0, 1.2, 0]}
-      /> */}
+ 
       <CameraManager />
       <Environment
         preset="warehouse"
