@@ -1,0 +1,74 @@
+.menu {
+  position: fixed;
+  top: 0vh;
+  top: 0dvh;
+  z-index: 4;
+  font-size: 24px;
+  height: 3rem;
+  width: 8rem;
+  background-color: #91919192;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 99px;
+  margin: 1.5rem 0rem 0rem 2.5rem;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.menuNav {
+  position: fixed;
+  width: 8rem;
+  margin: 1.5rem 2.5rem;
+  padding: 3.5rem 0rem 0.5rem 0rem;
+  top: 0vh;
+  top: 0dvh;
+  z-index: 3;
+  font-size: 27px;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  align-items: center;
+  color: #c4c4c4;
+  background-color: #3131316f;
+  border-radius: 22px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+@media screen and (max-width: 1600px) {
+  .menu {
+    font-size: 20px;
+    height: 2.5rem;
+    width: 7rem;
+    margin: 1.5rem 2.5rem;
+  }
+  .menuNav {
+    width: 7rem;
+    margin: 1.5rem 0rem 0rem 2.5rem;
+    padding: 2.7rem 0rem 0.5rem 0rem;
+    font-size: 22px;
+    gap: 0.4rem;
+  }
+}
+@media screen and (max-width: 1300px) {
+
+}
+@media screen and (max-width: 640px) {
+  .menu {
+    font-size: 18px;
+    height: 2.2rem;
+    width: 5rem;
+    margin: .7rem .5rem;
+  }
+  .menuNav {
+    width: 5rem;
+    margin: .66rem 0rem 0rem .5rem;
+    padding: 2.7rem 0rem 0.5rem 0rem;
+    font-size: 18px;
+    gap: 0.4rem;
+    border-radius: 20px;
+
+    // border: 1px white solid;
+  }
+}

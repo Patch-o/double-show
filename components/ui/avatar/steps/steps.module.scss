@@ -1,0 +1,208 @@
+.box {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  h1 {
+    font-size: 32px;
+    font-weight: 600;
+    // margin: 20px;
+  }
+  p {
+    font-size: 20px;
+    font-weight: 300;
+    padding: 10px;
+    color: rgb(227, 227, 227);
+  }
+}
+.btn {
+  position: relative;
+  display: inline-flex; /* o flex/inline-flex, según tu layout */
+  align-items: center; /* centra verticalmente */
+  justify-content: center; /* centra horizontalmente */
+
+  padding: 0.85rem 1rem; /* controla tú la “altura” aquí */
+  font-size: 1.35rem;
+  line-height: 1.35rem; /* igual al font-size: ni más ni menos */
+  letter-spacing: 2px;
+  font-weight: 200;
+
+  border-radius: 100px;
+  background-color: #00000031;
+  color: #fff; /* asegúrate de tener contraste */
+  cursor: pointer;
+  white-space: nowrap; /* que no se rompa en dos líneas */
+  transition: background 0.25s;
+  &:hover {
+    background-color: #58585841;
+  }
+  & input[type="file"] {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    opacity: 0;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+}
+.imgPreview{
+  border-radius: 20px;
+  width: 400px;
+  height: auto;
+}
+.photoPlace {
+  display: grid;
+  place-content: center;
+  font-size: 3rem;
+  font-weight: 300;
+  width: 220px;
+  height: 300px;
+  background-color: #00000031;
+  border-radius: 40px;
+  margin: 2rem;
+}
+.inputContainer{
+  display: flex;
+  gap: 1rem;
+}
+.inputWrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+width: 15rem;
+  padding: 0.5rem 1rem;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.inputTag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 1.5rem;
+  // background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+
+  font-size: 1.3rem;
+  color: #fff;
+}
+
+.numberInput {
+  border: none;
+  background: transparent;
+  color: #fff;
+
+  font-size: 1rem;
+  font-weight: 300;
+
+  min-width: 15rem; 
+  width: auto;
+  &::-webkit-outer-spin-button,
+  &::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  -moz-appearance: textfield;
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.2rem;
+  }
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.loadingTrack {
+  width: 100%;
+  height: 0.4rem;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-top: 1.5rem;
+}
+.loadingProgress {
+  height: 100%;
+  background-color: #fff;
+  border-radius: 9999px;
+}
+@media screen and (max-width: 640px) {
+  .box {
+    width: 100vw;
+    h1 {
+      font-size: 20px;
+      font-weight: 600;
+      // margin: 20px;
+    }
+    p {
+      font-size: 14px;
+      padding: 3px;
+    }
+  }
+  .btn {
+    font-size: 1rem;
+    padding: 0.65rem 1.25rem;
+    border-radius: 100px;
+    background-color: #00000031;
+  }
+  .imgPreview{
+    border-radius: 15px;
+    height: 250px;
+    width: auto;
+  }
+
+  .photoPlace {
+    font-size: 3rem;
+    max-width: 150px;
+    height: 180px;
+    border-radius: 20px;
+    margin: 0.5rem;
+  }
+  .inputContainer{
+    flex-direction: column;
+    gap: .5rem;
+  }
+  .inputWrapper {
+    gap: 0.5rem;
+  width: 13.5rem;
+    padding: 0.5rem 1rem;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 100px;
+    input{
+      font-size: 1.02rem;
+    }
+  }
+  
+  .inputTag {
+    height: 1.5rem;
+    font-size: 1rem;
+  }
+  
+  .numberInput {
+    font-size: .75rem;
+    min-width: 15rem; 
+    width: fit-content;
+    display: flex;
+    justify-content: flex-end;
+    &::placeholder{
+      font-size: 1rem;
+    }
+    &::-webkit-input-placeholder {
+      font-size: 1rem;
+    }
+  }
+  .loadingTrack {
+    width: 50%;
+  }
+  .loadingProgress {
+    background-color: #fff;
+    border-radius: 9999px;
+  }
+}

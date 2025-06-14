@@ -1,0 +1,85 @@
+.sizeWrap {
+  position: fixed;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  z-index: 4;
+  padding: 1rem 1.2rem;
+  border-radius: 999px;
+  height: 4rem;
+  width: fit-content;
+  bottom: 10vh;
+  left: 50%;
+  transform: translateX(-50%);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  background-color: #6b6b6b2d;
+  color: rgba(142, 142, 142, 0.767);
+  button{
+    transition: .3s ease;
+  }
+}
+.sizeBtn{
+  color: white;
+  width: 2rem;
+  height: 2rem;
+}
+
+.sizeActive{
+  width: 2rem;
+  height: 2rem;
+  background-color: #6f6f6f91;
+  color: rgb(255, 255, 255);
+  border-radius: 4px;
+}
+
+.addToCartBtn{
+  font-size: 1.2rem;
+  padding: .5rem;
+  color: black;
+  background: rgb(255, 255, 255);
+  border-radius: 50px;
+}
+
+@media screen and (max-width: 1600px) {
+  .sizeWrap {
+    gap: .8rem;
+    padding: .8rem 2rem;
+    height: 3rem;
+    bottom: 5vh;
+  }
+  .sizeBtn{
+    font-size: .8rem;
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  
+  .sizeActive{
+    font-size: .8rem;
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .sizeWrap {
+    gap: .6rem;
+    padding: .7rem 1.4rem;
+    height: 2.7rem;
+    bottom: 3vh;
+  }
+  
+}
+
+
+@media screen and (max-width: 640px) {
+  .sizeWrap {
+    gap: .1rem;
+    padding: .7rem .7rem;
+    height: 2.25rem;
+    bottom: 3.2vh;
+  }
+}
+

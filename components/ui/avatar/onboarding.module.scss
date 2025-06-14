@@ -1,0 +1,14 @@
+.container {
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+    background: #9b9b9b12;
+    display: grid;
+    place-items: center;
+    backdrop-filter: blur(40px);
+    -webkit-backdrop-filter: blur(40px);
+    // text-align: center;
+}
+
