@@ -14,7 +14,7 @@
     "@react-three/postprocessing": "^3.0.4",
     "@vercel/blob": "^1.1.1",
     "motion": "^12.9.4",
-    "next": "15.3.1",
+    "next": "15.3.8",
     "r3f-perf": "^7.2.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
